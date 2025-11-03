@@ -1,0 +1,57 @@
+:root{
+  --bg:#e8f0ff;
+  --panel:#ffffff;
+  --accent:#ff6b6b;
+  --muted:#6b7280;
+  --shadow: 0 10px 30px rgba(20,30,60,0.08);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,Segoe UI,system-ui,Arial,sans-serif;background:linear-gradient(180deg,var(--bg),#ffffff 60%);color:#0b1220}
+
+.site-header{
+  background: linear-gradient(90deg,#2a7bf6 0%, #7ad0ff 100%);
+  color:white;
+  padding:18px 16px;
+  box-shadow:var(--shadow);
+}
+.header-inner{max-width:980px;margin:0 auto;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.title{font-size:1.05rem;margin:0;font-weight:600}
+.subtitle{font-size:1.35rem;margin:0;font-weight:700;letter-spacing:0.6px}
+
+.main{max-width:980px;margin:28px auto;padding:0 16px;display:grid;grid-template-columns:1fr;gap:20px}
+
+.game-panel{
+  display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap;
+  background:var(--panel);padding:20px;border-radius:12px;box-shadow:var(--shadow);
+  background-image: url('background-decor.png');
+  background-repeat:no-repeat;background-position:top right;background-size:180px;
+}
+
+.canvas-wrap{
+  flex:1 1 420px;min-width:300px;max-width:640px;display:flex;justify-content:center;align-items:center;padding:10px;
+}
+canvas{
+  width:100%;height:auto;border-radius:8px;border:4px solid rgba(10,20,40,0.06);background:#cfe8ff;
+  box-shadow:0 8px 20px rgba(15,25,45,0.06);
+}
+
+.controls{display:flex;align-items:center;gap:16px}
+#restartBtn{background:var(--accent);color:white;border:none;padding:8px 12px;border-radius:8px;cursor:pointer;font-weight:600}
+#restartBtn:active{transform:translateY(1px)}
+.score{margin:0;color:var(--muted)}
+
+.reflection{background:linear-gradient(180deg,#ffffff,#fafafa);padding:14px;border-radius:10px}
+.reflection h3{margin-top:0}
+
+.extra{display:flex;justify-content:flex-end}
+.extra-link{color:#075985;text-decoration:none;font-weight:600}
+
+.site-footer{text-align:center;color:var(--muted);padding:12px;font-size:0.9rem}
+
+@media (max-width:720px){
+  .header-inner{justify-content:center;text-align:center}
+  .game-panel{padding:12px}
+  .canvas-wrap{flex-basis:100%}
+  .extra{justify-content:center}
+}

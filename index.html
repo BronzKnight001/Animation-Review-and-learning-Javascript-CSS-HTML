@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Stick Hero — Assignment</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="title">Luis Angel Mojica Ochoa</h1>
+      <h2 class="subtitle">Stick Hero</h2>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="game-panel">
+      <div class="canvas-wrap">
+        <canvas id="gameCanvas" width="600" height="360" aria-label="Stick Hero game"></canvas>
+      </div>
+      <div class="controls">
+        <button id="restartBtn">Restart</button>
+        <p class="score">Score: <span id="score">0</span></p>
+      </div>
+    </section>
+
+    <section class="reflection">
+      <h3>Reflection</h3>
+      <p>I found this assignment rewarding: connecting canvas drawing and timing felt straightforward, but getting the stick-length physics to feel correct required several small adjustments.</p>
+      <p>Tuning speeds and sizes was the most challenging part, and it helped me practice debugging layered animation logic.</p>
+    </section>
+
+    <nav class="extra">
+      <a href="second-game.html" class="extra-link">Extra: Play a second game (if you add it)</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>Submitted for Canvas & JavaScript Assignment #3</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
